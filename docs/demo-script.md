@@ -75,7 +75,8 @@ gone, which `ssh azureuser@20.219.66.205 uptime` tells you in one command.
 Every other terminal:
 
 ```bash
-export KUBECONFIG=~/.kube/k3s-arya.yaml
+cd ~/Desktop/projects/k8s-selfheal
+export KUBECONFIG=$PWD/k3s-arya.yaml    # it lives in the repo root, NOT ~/.kube/
 kubectl get nodes          # proves the tunnel is up
 ```
 
